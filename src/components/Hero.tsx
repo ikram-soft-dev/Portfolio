@@ -122,7 +122,7 @@ export default function Hero() {
               <div className="relative w-[60%] h-[60%] rounded-full p-2 bg-slate-950 shadow-2xl shadow-blue-500/10">
                 <div className="w-full h-full rounded-full overflow-hidden relative border-4 border-slate-800/50">
                   <NextImage
-                    src="/ikram.pic.jpeg"
+                    src="/ikram.jpeg"
                     alt="Muhammad Ikram"
                     fill
                     sizes="(min-width: 1024px) 500px, (min-width: 768px) 450px, 300px"
