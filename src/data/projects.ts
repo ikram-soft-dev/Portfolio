@@ -16,7 +16,7 @@ export const projects: Project[] = [
     description: "A modern, secure blogging platform with admin dashboard, rich text editor, and user engagement features like comments and likes.",
     techStack: ["Python", "Flask", "SQLite3", "Bootstrap 5", "SQLAlchemy"],
     githubUrl: "https://github.com/ikram-soft-dev/personal_web_app",
-    demoUrl: "https://github.com/ikram-soft-dev/personal_web_app",
+    demoUrl: "https://personalwebapp-production.up.railway.app",
     image: "https://placehold.co/600x400?text=Blogging+App"
   },
   {
